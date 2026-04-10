@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+
+# Nsight profile outputs (binary files — keep .md notes, ignore .nsys-rep/.ncu-rep)
+profile/*.nsys-rep
+profile/*.ncu-rep
+profile/*.sqlite
+
+# Benchmark CSVs are tracked (they're small), but ignore any temp outputs
+*.o
+*.d
+
+# OS
+.DS_Store
